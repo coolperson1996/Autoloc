@@ -1,8 +1,8 @@
 package fr.eceautoloc.autolocapi;
 
 
-import fr.eceautoloc.autolocapi.domain.CategorieVehicule;
-import fr.eceautoloc.autolocapi.domain.StatutVehicule;
+import fr.ece.autoloc.domain.CategorieVehicule;
+import fr.ece.autoloc.domain.StatutVehicule;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;

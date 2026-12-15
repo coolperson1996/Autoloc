@@ -1,4 +1,4 @@
-package fr.eceautoloc.autolocapi.domain;
+package fr.ece.autoloc.domain;
 
 public enum RoleEmploye {
     AGENT, MANAGER
