@@ -11,7 +11,7 @@
     <groupId>fr.ece</groupId>
     <artifactId>autoloc-api</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>Autoloc-api</name>
+    <name>autoloc-api</name>
     <description>Autoloc-api</description>
     <url/>
     <licenses>
