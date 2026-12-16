@@ -8,8 +8,8 @@
         <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>fr.eceautoloc</groupId>
-    <artifactId>Autoloc-api</artifactId>
+    <groupId>fr.ece</groupId>
+    <artifactId>autoloc-api</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>Autoloc-api</name>
     <description>Autoloc-api</description>
