@@ -1,18 +1,11 @@
 package fr.ece.autoloc.domain;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
+
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
-import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -22,8 +15,6 @@ import java.time.LocalDate;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
-import java.util.ArrayList;
-import java.util.List;
 
 @Entity
 @Table(name = "paiement")
@@ -47,11 +38,5 @@ public class Paiement {
     @Column(nullable = false, length = 20)
     private ModePaiement modePaiement;
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "contrat_id")
     private Contrat contrat;
-    @OneToOne(fetch = FetchType.LAZY)
-    private Reservation reservation;
-
-    @OneToMany(mappedBy = "contrat", cascade = CascadeType.ALL, orphanRemoval = true)
-    private List<Paiement> paiements = new ArrayList<>();
 }
