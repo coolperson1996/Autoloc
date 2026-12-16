@@ -7,7 +7,12 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 import java.math.BigDecimal;
-    @Entity
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+@Entity
     @Table(name = "vehicule")
     @Getter
     @Setter
@@ -31,4 +36,13 @@ import java.math.BigDecimal;
         @Enumerated(EnumType.STRING)
         @Column(nullable = false, length = 20)
         private StatutVehicule statut;
+        @ManyToOne(fetch = FetchType.LAZY)
+        private Agence agence;
+
+        @ManyToMany
+        @JoinTable(name = "vehicle_equipment")
+        private Set<Equipement> equipements = new HashSet<>();
+
+        @OneToMany(mappedBy = "vehicule", cascade = CascadeType.PERSIST)
+        private List<Maintenance> maintenances = new ArrayList<>();
 }
